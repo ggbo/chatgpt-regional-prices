@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "fx_snapshot_id": "d49cd2c282220daafa05d10bff1a0561fdfa5aca89715a279b9747fdb2f9f8b8",
-  "generated_at": "2026-12-02T14:25:37.838992Z",
-  "fetched_at": "2026-12-02T14:25:37.838992Z",
+  "fx_snapshot_id": "64afb9754022a4ccd1b1989e86c8ea936e4d3837ad2ddb5f32cfcec5b2051893",
+  "generated_at": "2026-12-02T14:48:57.594115Z",
+  "fetched_at": "2026-12-02T14:48:57.594115Z",
   "base": "USD",
   "stale": false,
   "source": {
     "kind": "frankfurter",
     "url": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=AED%2CAUD%2CBRL%2CCAD%2CCHF%2CCLP%2CCNY%2CCOP%2CCZK%2CDKK%2CEGP%2CEUR%2CGBP%2CHUF%2CIDR%2CILS%2CINR%2CJPY%2CKRW%2CKZT%2CMXN%2CMYR%2CNGN%2CNOK%2CNZD%2CPEN%2CPHP%2CPKR%2CPLN%2CQAR%2CRON%2CSAR%2CSEK%2CSGD%2CTHB%2CTWD%2CTZS%2CVND%2CZAR&expand=providers",
-    "body_sha256": "496167488ef3c3902b08a96b1aba350e361a52ad3a04c2846ba91ecfeaeab8eb"
+    "body_sha256": "32e6d0b9f1cac7d96587ac14f8295ccba49dbfa6f0e8fea962becabc6e65f089"
   },
   "rates": [
     {
@@ -91,6 +91,12 @@
         {
           "key": "BNRRW",
           "date": "2026-12-02",
+          "rate": "3.6728",
+          "excluded": true
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
           "rate": "3.6728",
           "excluded": true
         },
@@ -1052,6 +1058,11 @@
           "rate": "1.4262"
         },
         {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "1.4238"
+        },
+        {
           "key": "BOC",
           "date": "2026-12-01",
           "rate": "1.4265"
@@ -1351,7 +1362,7 @@
     },
     {
       "quote": "CHF",
-      "rate": "0.84326",
+      "rate": "0.84316",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -1453,6 +1464,11 @@
           "key": "BNRRW",
           "date": "2026-12-02",
           "rate": "0.84695"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "0.8357"
         },
         {
           "key": "BOC",
@@ -1927,6 +1943,11 @@
           "key": "BNRRW",
           "date": "2026-12-02",
           "rate": "6.6607"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "6.6541"
         },
         {
           "key": "BOB",
@@ -2471,7 +2492,7 @@
     },
     {
       "quote": "DKK",
-      "rate": "6.8605",
+      "rate": "6.8598",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -2548,6 +2569,11 @@
           "key": "BNR",
           "date": "2026-12-02",
           "rate": "6.8837"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "6.8171"
         },
         {
           "key": "BOE",
@@ -2921,7 +2947,7 @@
     },
     {
       "quote": "EUR",
-      "rate": "0.91777",
+      "rate": "0.91775",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -3045,6 +3071,11 @@
           "rate": "0.92047"
         },
         {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "0.91208"
+        },
+        {
           "key": "BOB",
           "date": "2026-12-02",
           "rate": "0.92072"
@@ -3101,8 +3132,8 @@
         },
         {
           "key": "BOZ",
-          "date": "2026-12-01",
-          "rate": "0.91773"
+          "date": "2026-12-02",
+          "rate": "0.92191"
         },
         {
           "key": "BRB",
@@ -3400,7 +3431,7 @@
     },
     {
       "quote": "GBP",
-      "rate": "0.76624",
+      "rate": "0.76605",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -3519,6 +3550,11 @@
           "rate": "0.76834"
         },
         {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "0.7616"
+        },
+        {
           "key": "BOB",
           "date": "2026-12-02",
           "rate": "0.76773"
@@ -3570,8 +3606,8 @@
         },
         {
           "key": "BOZ",
-          "date": "2026-12-01",
-          "rate": "0.76687"
+          "date": "2026-12-02",
+          "rate": "0.76849"
         },
         {
           "key": "BRB",
@@ -3661,8 +3697,7 @@
         {
           "key": "CBTT",
           "date": "2026-11-27",
-          "rate": "0.72802",
-          "excluded": true
+          "rate": "0.72802"
         },
         {
           "key": "CBU",
@@ -4668,7 +4703,7 @@
     },
     {
       "quote": "JPY",
-      "rate": "160.18",
+      "rate": "160.17",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -4791,6 +4826,11 @@
           "key": "BNRRW",
           "date": "2026-12-02",
           "rate": "160.73"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "159.53"
         },
         {
           "key": "BOB",
@@ -5895,7 +5935,7 @@
     },
     {
       "quote": "NOK",
-      "rate": "9.8074",
+      "rate": "9.8061",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -5977,6 +6017,11 @@
           "key": "BNR",
           "date": "2026-12-02",
           "rate": "9.8138"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "9.7224"
         },
         {
           "key": "BOC",
@@ -7348,6 +7393,12 @@
           "excluded": true
         },
         {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "3.7515",
+          "excluded": true
+        },
+        {
           "key": "BOE",
           "date": "2026-11-30",
           "rate": "3.7518",
@@ -7543,7 +7594,7 @@
     },
     {
       "quote": "SEK",
-      "rate": "10.2811",
+      "rate": "10.28",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -7630,6 +7681,11 @@
           "key": "BNR",
           "date": "2026-12-02",
           "rate": "10.314"
+        },
+        {
+          "key": "BOA",
+          "date": "2026-11-30",
+          "rate": "10.2075"
         },
         {
           "key": "BOC",
@@ -8712,7 +8768,7 @@
     },
     {
       "quote": "ZAR",
-      "rate": "17.3515",
+      "rate": "17.3518",
       "rate_date": "2026-12-02",
       "providers": [
         {
@@ -8817,8 +8873,8 @@
         },
         {
           "key": "BOZ",
-          "date": "2026-12-01",
-          "rate": "17.394"
+          "date": "2026-12-02",
+          "rate": "17.411"
         },
         {
           "key": "BRB",
