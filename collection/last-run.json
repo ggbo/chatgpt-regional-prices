@@ -1,16 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "run_id": "47466841643",
+  "run_id": "47466944187",
   "policy_revision": "serial-72h-v5-priority",
   "mode": "fill",
-  "started_at": "2026-12-05T03:34:43Z",
-  "completed_at": "2026-12-05T03:35:27Z",
+  "started_at": "2026-12-05T03:36:24Z",
+  "completed_at": "2026-12-05T03:37:06Z",
   "selected_target_ids": [
-    "DJ",
-    "ST",
-    "TD",
-    "MH",
-    "ML",
+    "MV",
+    "RO",
+    "BE",
+    "RS",
     "GS",
     "HK",
     "HM",
@@ -31,11 +30,10 @@
     "EH"
   ],
   "attempted_target_ids": [
-    "DJ",
-    "ST",
-    "TD",
-    "MH",
-    "ML",
+    "MV",
+    "RO",
+    "BE",
+    "RS",
     "GS",
     "HK",
     "HM",
@@ -58,17 +56,18 @@
   "not_started_target_ids": [],
   "resumed_target_ids": [],
   "out_of_order_target_ids": [],
-  "accepted_valid_cell_count": 25,
+  "accepted_valid_cell_count": 19,
   "initial_fill_progress_count": 0,
   "initial_fill_pending_count": 18,
   "initial_fill_eligible_count": 18,
   "initial_fill_exhausted_count": 0,
   "initial_fill_exhausted_target_ids": [],
   "immediate_continuation": true,
-  "observation_started_at": "2026-12-05T03:34:43.674699Z",
-  "observation_completed_at": "2026-12-05T03:35:27.674825Z",
+  "observation_started_at": "2026-12-05T03:36:24.831513Z",
+  "observation_completed_at": "2026-12-05T03:37:06.831710Z",
   "status_counts": {
-    "valid_quote": 25,
+    "valid_quote": 19,
+    "stale_quote": 1,
     "request_failed": 90
   },
   "window": {
@@ -78,8 +77,8 @@
     "successful_within_window_count": 232,
     "overdue_target_ids": [],
     "overdue_target_count": 0,
-    "oldest_attempt_at": "2026-12-03T03:34:44.623918Z",
-    "oldest_attempt_age_hours": 48.01177113388889,
+    "oldest_attempt_at": "2026-12-03T03:36:24.872889Z",
+    "oldest_attempt_age_hours": 48.011424197500006,
     "bootstrap_remaining_count": 0,
     "bootstrap_completed_at": "2026-10-19T13:16:35Z",
     "retry_pending_count": 20,
@@ -88,5 +87,5 @@
     "successful_price_window_complete": false
   },
   "environment": "GitHub Actions",
-  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/47466841643"
+  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/47466944187"
 }
