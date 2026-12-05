@@ -1,13 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "run_id": "47556803608",
+  "run_id": "47556903315",
   "policy_revision": "serial-72h-v5-priority",
   "mode": "fill",
-  "started_at": "2026-12-05T20:12:50Z",
-  "completed_at": "2026-12-05T20:13:28Z",
+  "started_at": "2026-12-05T20:14:22Z",
+  "completed_at": "2026-12-05T20:15:06Z",
   "selected_target_ids": [
-    "MM",
-    "MR",
+    "BZ",
+    "FK",
+    "GE",
+    "GU",
+    "HR",
     "GS",
     "HK",
     "HM",
@@ -28,8 +31,11 @@
     "EH"
   ],
   "attempted_target_ids": [
-    "MM",
-    "MR",
+    "BZ",
+    "FK",
+    "GE",
+    "GU",
+    "HR",
     "GS",
     "HK",
     "HM",
@@ -52,17 +58,17 @@
   "not_started_target_ids": [],
   "resumed_target_ids": [],
   "out_of_order_target_ids": [],
-  "accepted_valid_cell_count": 10,
+  "accepted_valid_cell_count": 25,
   "initial_fill_progress_count": 0,
   "initial_fill_pending_count": 18,
   "initial_fill_eligible_count": 18,
   "initial_fill_exhausted_count": 0,
   "initial_fill_exhausted_target_ids": [],
   "immediate_continuation": true,
-  "observation_started_at": "2026-12-05T20:12:50.401361Z",
-  "observation_completed_at": "2026-12-05T20:13:28.401548Z",
+  "observation_started_at": "2026-12-05T20:14:22.195549Z",
+  "observation_completed_at": "2026-12-05T20:15:06.195704Z",
   "status_counts": {
-    "valid_quote": 10,
+    "valid_quote": 25,
     "request_failed": 90
   },
   "window": {
@@ -72,8 +78,8 @@
     "successful_within_window_count": 232,
     "overdue_target_ids": [],
     "overdue_target_count": 0,
-    "oldest_attempt_at": "2026-12-03T20:12:50.855124Z",
-    "oldest_attempt_age_hours": 48.01031802111111,
+    "oldest_attempt_at": "2026-12-03T20:14:49.013735Z",
+    "oldest_attempt_age_hours": 48.00471840694445,
     "bootstrap_remaining_count": 0,
     "bootstrap_completed_at": "2026-10-19T13:16:35Z",
     "retry_pending_count": 20,
@@ -82,5 +88,5 @@
     "successful_price_window_complete": false
   },
   "environment": "GitHub Actions",
-  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/47556803608"
+  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/47556903315"
 }
