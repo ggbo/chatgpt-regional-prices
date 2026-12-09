@@ -1,18 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "run_id": "48344157431",
+  "run_id": "48344407544",
   "policy_revision": "serial-72h-v5-priority",
   "mode": "fill",
-  "started_at": "2026-12-09T17:08:42Z",
-  "completed_at": "2026-12-09T17:09:31Z",
+  "started_at": "2026-12-09T17:10:33Z",
+  "completed_at": "2026-12-09T17:11:09Z",
   "selected_target_ids": [
-    "IQ",
-    "LB",
-    "CI",
-    "SM",
-    "NC",
-    "SD",
-    "KH",
+    "RS",
     "GS",
     "HK",
     "HM",
@@ -33,13 +27,7 @@
     "EH"
   ],
   "attempted_target_ids": [
-    "IQ",
-    "LB",
-    "CI",
-    "SM",
-    "NC",
-    "SD",
-    "KH",
+    "RS",
     "GS",
     "HK",
     "HM",
@@ -62,17 +50,18 @@
   "not_started_target_ids": [],
   "resumed_target_ids": [],
   "out_of_order_target_ids": [],
-  "accepted_valid_cell_count": 35,
+  "accepted_valid_cell_count": 4,
   "initial_fill_progress_count": 0,
   "initial_fill_pending_count": 18,
   "initial_fill_eligible_count": 18,
   "initial_fill_exhausted_count": 0,
   "initial_fill_exhausted_target_ids": [],
   "immediate_continuation": true,
-  "observation_started_at": "2026-12-09T17:08:42.831719Z",
-  "observation_completed_at": "2026-12-09T17:09:30.831850Z",
+  "observation_started_at": "2026-12-09T17:10:33.582522Z",
+  "observation_completed_at": "2026-12-09T17:11:09.582673Z",
   "status_counts": {
-    "valid_quote": 35,
+    "valid_quote": 4,
+    "stale_quote": 1,
     "request_failed": 90
   },
   "window": {
@@ -83,7 +72,7 @@
     "overdue_target_ids": [],
     "overdue_target_count": 0,
     "oldest_attempt_at": "2026-12-07T20:07:23.473984Z",
-    "oldest_attempt_age_hours": 45.03542389333333,
+    "oldest_attempt_age_hours": 45.06264611555555,
     "bootstrap_remaining_count": 0,
     "bootstrap_completed_at": "2026-10-19T13:16:35Z",
     "retry_pending_count": 20,
@@ -92,5 +81,5 @@
     "successful_price_window_complete": false
   },
   "environment": "GitHub Actions",
-  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/48344157431"
+  "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/48344407544"
 }
