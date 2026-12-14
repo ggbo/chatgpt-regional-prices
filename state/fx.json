@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "fx_snapshot_id": "a68009b4e7ed35f1911c4c16a96f23c93d7fe9b6ec959c965462205dee57eb38",
-  "generated_at": "2026-12-14T00:31:42.456500Z",
-  "fetched_at": "2026-12-14T00:31:42.456500Z",
+  "fx_snapshot_id": "3025147d4a2fbee120b62a41ac7a821ac169c4da8fd5fe71043bbde36b166115",
+  "generated_at": "2026-12-14T00:47:24.878069Z",
+  "fetched_at": "2026-12-14T00:47:24.878069Z",
   "base": "USD",
   "stale": false,
   "source": {
     "kind": "frankfurter",
     "url": "https://api.frankfurter.dev/v2/rates?base=USD&quotes=AED%2CAUD%2CBRL%2CCAD%2CCHF%2CCLP%2CCNY%2CCOP%2CCZK%2CDKK%2CEGP%2CEUR%2CGBP%2CHUF%2CIDR%2CILS%2CINR%2CJPY%2CKRW%2CKZT%2CMXN%2CMYR%2CNGN%2CNOK%2CNZD%2CPEN%2CPHP%2CPKR%2CPLN%2CQAR%2CRON%2CSAR%2CSEK%2CSGD%2CTHB%2CTWD%2CTZS%2CVND%2CZAR&expand=providers",
-    "body_sha256": "08cb87513e4c6f70fcacda92854a35b2e6470e59d5a6895da7e1db7fac0953ec"
+    "body_sha256": "139bfa1d0ff2edeb37727be4232d11e5f6cc008ca19d2f9f5864a5b5c5079d21"
   },
   "rates": [
     {
@@ -134,6 +134,12 @@
           "key": "CBG",
           "date": "2026-12-11",
           "rate": "3.6726",
+          "excluded": true
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "3.6725",
           "excluded": true
         },
         {
@@ -507,6 +513,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "1.5168"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "1.5341"
         },
         {
           "key": "CBK",
@@ -1223,6 +1234,11 @@
           "rate": "1.4288"
         },
         {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "1.438"
+        },
+        {
           "key": "CBK",
           "date": "2026-12-04",
           "rate": "1.4273"
@@ -1451,7 +1467,7 @@
     },
     {
       "quote": "CHF",
-      "rate": "0.85964",
+      "rate": "0.85968",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -1663,6 +1679,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "0.85483"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "0.86249"
         },
         {
           "key": "CBK",
@@ -1981,7 +2002,7 @@
     },
     {
       "quote": "CNY",
-      "rate": "6.6715",
+      "rate": "6.6716",
       "rate_date": "2026-12-14",
       "providers": [
         {
@@ -2188,6 +2209,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "6.6763"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "6.6797"
         },
         {
           "key": "CBK",
@@ -2677,7 +2703,7 @@
     },
     {
       "quote": "DKK",
-      "rate": "6.9074",
+      "rate": "6.9077",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -2839,6 +2865,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "6.8697"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "6.9297"
         },
         {
           "key": "CBK",
@@ -3171,7 +3202,7 @@
     },
     {
       "quote": "EUR",
-      "rate": "0.92481",
+      "rate": "0.92484",
       "rate_date": "2026-12-14",
       "providers": [
         {
@@ -3429,6 +3460,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "0.91912"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "0.92689"
         },
         {
           "key": "CBK",
@@ -3700,7 +3736,7 @@
     },
     {
       "quote": "GBP",
-      "rate": "0.77127",
+      "rate": "0.77129",
       "rate_date": "2026-12-14",
       "providers": [
         {
@@ -3947,6 +3983,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "0.76714"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "0.77341"
         },
         {
           "key": "CBK",
@@ -4394,7 +4435,7 @@
     },
     {
       "quote": "IDR",
-      "rate": "18380",
+      "rate": "18381",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -4441,6 +4482,11 @@
           "key": "BOTA",
           "date": "2026-12-12",
           "rate": "18372"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "18402"
         },
         {
           "key": "CBKKW",
@@ -4852,6 +4898,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "92.41"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "92.33"
         },
         {
           "key": "CBK",
@@ -5292,6 +5343,11 @@
           "rate": "160.92"
         },
         {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "161.33"
+        },
+        {
           "key": "CBK",
           "date": "2026-12-04",
           "rate": "160.76"
@@ -5541,7 +5597,7 @@
     },
     {
       "quote": "KRW",
-      "rate": "1324.72",
+      "rate": "1324.74",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -5613,6 +5669,11 @@
           "key": "CBAR",
           "date": "2026-12-11",
           "rate": "1330.2"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "1325.65"
         },
         {
           "key": "CBKKW",
@@ -5789,7 +5850,7 @@
     },
     {
       "quote": "KZT",
-      "rate": "469.02",
+      "rate": "469.07",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -5816,6 +5877,11 @@
           "key": "CBAR",
           "date": "2026-12-11",
           "rate": "468.19"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "470.0"
         },
         {
           "key": "CBKKW",
@@ -6043,7 +6109,7 @@
     },
     {
       "quote": "MYR",
-      "rate": "4.1642",
+      "rate": "4.1644",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -6105,6 +6171,11 @@
           "key": "BOTA",
           "date": "2026-12-12",
           "rate": "4.1505"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "4.1737"
         },
         {
           "key": "CBKKW",
@@ -6332,7 +6403,7 @@
     },
     {
       "quote": "NOK",
-      "rate": "9.9058",
+      "rate": "9.9063",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -6514,6 +6585,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "9.8373"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "9.9479"
         },
         {
           "key": "CBK",
@@ -6709,7 +6785,7 @@
     },
     {
       "quote": "NZD",
-      "rate": "1.855",
+      "rate": "1.8551",
       "rate_date": "2026-12-14",
       "providers": [
         {
@@ -6816,6 +6892,11 @@
           "key": "CBG",
           "date": "2026-12-11",
           "rate": "1.8612"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "1.8574"
         },
         {
           "key": "CBKKW",
@@ -7112,6 +7193,11 @@
           "rate": "64.319"
         },
         {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "64.074"
+        },
+        {
           "key": "CBKKW",
           "date": "2026-12-13",
           "rate": "64.024"
@@ -7225,7 +7311,7 @@
     },
     {
       "quote": "PKR",
-      "rate": "277.06",
+      "rate": "277.02",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -7252,6 +7338,11 @@
           "key": "CBAR",
           "date": "2026-12-11",
           "rate": "277.73"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "276.34"
         },
         {
           "key": "CBKKW",
@@ -7567,6 +7658,12 @@
         {
           "key": "CBI",
           "date": "2026-12-09",
+          "rate": "3.64",
+          "excluded": true
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
           "rate": "3.64",
           "excluded": true
         },
@@ -7924,6 +8021,12 @@
           "excluded": true
         },
         {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "3.75",
+          "excluded": true
+        },
+        {
           "key": "CBK",
           "date": "2026-12-04",
           "rate": "3.7543",
@@ -8083,7 +8186,7 @@
     },
     {
       "quote": "SEK",
-      "rate": "10.4207",
+      "rate": "10.4211",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -8270,6 +8373,11 @@
           "key": "CBI",
           "date": "2026-12-09",
           "rate": "10.3336"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "10.4455"
         },
         {
           "key": "CBK",
@@ -8584,6 +8692,11 @@
           "rate": "1.296"
         },
         {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "1.2962"
+        },
+        {
           "key": "CBK",
           "date": "2026-12-04",
           "rate": "1.296"
@@ -8818,6 +8931,11 @@
         {
           "key": "CBG",
           "date": "2026-12-11",
+          "rate": "33.963"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
           "rate": "33.963"
         },
         {
@@ -9306,7 +9424,7 @@
     },
     {
       "quote": "ZAR",
-      "rate": "17.4764",
+      "rate": "17.4769",
       "rate_date": "2026-12-13",
       "providers": [
         {
@@ -9433,6 +9551,11 @@
           "key": "CBG",
           "date": "2026-12-11",
           "rate": "17.5556"
+        },
+        {
+          "key": "CBIIR",
+          "date": "2026-12-13",
+          "rate": "17.5028"
         },
         {
           "key": "CBK",
