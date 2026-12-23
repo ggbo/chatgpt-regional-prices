@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "data_snapshot_id": "29e2f3035a9c6a27aec4bf40",
+  "data_snapshot_id": "004cf4753966551572ad0800",
   "result": "validated",
-  "last_run_at": "2026-12-23T03:42:36Z",
+  "last_run_at": "2026-12-23T03:44:35Z",
   "source_status": {
-    "started_at": "2026-12-23T03:41:54.785091Z",
-    "completed_at": "2026-12-23T03:42:36.905843Z",
+    "started_at": "2026-12-23T03:43:54.904247Z",
+    "completed_at": "2026-12-23T03:44:35.056098Z",
     "all_source_failed": false,
     "structural_failure": false,
-    "elapsed_seconds": 42.121
+    "elapsed_seconds": 40.152
   },
   "coverage": {
     "target_count": 252,
@@ -61,8 +61,8 @@
     "successful_within_window_count": 231,
     "overdue_target_ids": [],
     "overdue_target_count": 0,
-    "oldest_attempt_at": "2026-12-21T03:42:13.327108Z",
-    "oldest_attempt_age_hours": 48.00629802555556,
+    "oldest_attempt_at": "2026-12-21T03:44:03.133452Z",
+    "oldest_attempt_age_hours": 48.008851818888886,
     "bootstrap_remaining_count": 0,
     "bootstrap_completed_at": "2026-10-19T13:16:35Z",
     "retry_pending_count": 21,
@@ -72,16 +72,15 @@
   },
   "collection_run": {
     "schema_version": "1.0.0",
-    "run_id": "51235004740",
+    "run_id": "51235207619",
     "policy_revision": "serial-72h-v5-priority",
     "mode": "fill",
-    "started_at": "2026-12-23T03:41:54Z",
-    "completed_at": "2026-12-23T03:42:36Z",
+    "started_at": "2026-12-23T03:43:54Z",
+    "completed_at": "2026-12-23T03:44:35Z",
     "selected_target_ids": [
-      "ST",
-      "TD",
-      "MH",
-      "ML",
+      "MV",
+      "RO",
+      "BE",
       "GS",
       "HK",
       "HM",
@@ -102,10 +101,9 @@
       "EH"
     ],
     "attempted_target_ids": [
-      "ST",
-      "TD",
-      "MH",
-      "ML",
+      "MV",
+      "RO",
+      "BE",
       "GS",
       "HK",
       "HM",
@@ -128,17 +126,17 @@
     "not_started_target_ids": [],
     "resumed_target_ids": [],
     "out_of_order_target_ids": [],
-    "accepted_valid_cell_count": 20,
+    "accepted_valid_cell_count": 15,
     "initial_fill_progress_count": 0,
     "initial_fill_pending_count": 18,
     "initial_fill_eligible_count": 18,
     "initial_fill_exhausted_count": 0,
     "initial_fill_exhausted_target_ids": [],
     "immediate_continuation": true,
-    "observation_started_at": "2026-12-23T03:41:54.785441Z",
-    "observation_completed_at": "2026-12-23T03:42:36.785531Z",
+    "observation_started_at": "2026-12-23T03:43:54.904612Z",
+    "observation_completed_at": "2026-12-23T03:44:34.904725Z",
     "status_counts": {
-      "valid_quote": 20,
+      "valid_quote": 15,
       "request_failed": 90
     },
     "window": {
@@ -148,8 +146,8 @@
       "successful_within_window_count": 231,
       "overdue_target_ids": [],
       "overdue_target_count": 0,
-      "oldest_attempt_at": "2026-12-21T03:42:13.327108Z",
-      "oldest_attempt_age_hours": 48.00629802555556,
+      "oldest_attempt_at": "2026-12-21T03:44:03.133452Z",
+      "oldest_attempt_age_hours": 48.008851818888886,
       "bootstrap_remaining_count": 0,
       "bootstrap_completed_at": "2026-10-19T13:16:35Z",
       "retry_pending_count": 21,
@@ -158,7 +156,7 @@
       "successful_price_window_complete": false
     },
     "environment": "GitHub Actions",
-    "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/51235004740"
+    "run_url": "https://github.com/ggbo/chatgpt-regional-prices/actions/runs/51235207619"
   },
   "deployment": {
     "state": "not_deployed",
